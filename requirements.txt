@@ -1,0 +1,18 @@
+# Core
+pandas>=2.1
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.4
+scipy>=1.11
+statsmodels>=0.14
+python-dateutil>=2.8
+pandas_market_calendars>=4.4
+pandas_datareader>=0.10
+fredapi>=0.5.1
+requests>=2.31
+tqdm>=4.66
+python-pptx>=0.6.23
+# Optional utilities
+pyyaml>=6.0
+# For parsing BLS calendars (optional convenience)
+ics>=0.7.2
